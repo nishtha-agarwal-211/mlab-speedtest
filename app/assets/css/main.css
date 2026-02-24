@@ -3715,7 +3715,7 @@ span.privacyConsentMessage {
 		}
 
 	#footer > .inner a {
-		border-bottom-color: rgba(255, 255, 255, 0.15);
+		border-bottom-color: rgba(255, 255, 255, 0.45);
 	}
 
 		#footer > .inner a:hover {
@@ -3724,7 +3724,7 @@ span.privacyConsentMessage {
 
 	#footer > .inner .menu {
 		font-size: 0.8em;
-		color: rgba(255, 255, 255, 0.15);
+		color: rgba(255, 255, 255, 0.75);
 	}
 
 	#header + #wrapper + #footer > .inner {
